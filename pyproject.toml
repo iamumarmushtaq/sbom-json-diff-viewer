@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sbom-json-diff-viewer"
+version = "0.1.0"
+description = "Diff two CycloneDX or SPDX JSON SBOMs and see what was added, removed, bumped, downgraded or relicensed."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["sbom", "cyclonedx", "spdx", "supply-chain-security", "dependency-management"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/sbom-json-diff-viewer"
+
+[project.scripts]
+sbom-json-diff-viewer = "sbom_json_diff_viewer:main"
+
+[tool.setuptools]
+py-modules = ["sbom_json_diff_viewer"]
